@@ -10,18 +10,6 @@ Página educativa em HTML e CSS com exemplos de comandos Git. Material de estudo
 - Sincronização com `git push` e `git pull`
 - Comandos adicionais em [outros.html](outros.html)
 
-## Visualizar
-
-Clone ou baixe o repositório e abra [index.html](index.html) no navegador. Não há instalação de dependências nem etapa de build.
-
-## Arquivos
-
-| Arquivo | Conteúdo |
-| --- | --- |
-| [index.html](index.html) | Guia dos comandos principais |
-| [outros.html](outros.html) | Comandos adicionais |
-| [styles.css](styles.css) | Estilos da página |
-
 ## Contexto
 
 Exercício de aprendizagem de Git e desenvolvimento web básico.
